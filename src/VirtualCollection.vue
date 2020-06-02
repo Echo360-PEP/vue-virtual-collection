@@ -138,7 +138,7 @@ export default {
                 scrollTop = this.$refs.outer.scrollTop
                 scrollLeft = this.$refs.outer.scrollLeft
             }
-            var indices = this._sectionManager.getCellIndices({
+            let indices = this._sectionManager.getCellIndices({
                 height: this.height,
                 width: this.width,
                 x: scrollLeft,

@@ -50,11 +50,29 @@ describe("SectionManager", function() {
     })
     it("assigns cells to the appropriate sections", () => {
         const sectionManager = initSectionManager()
-        expect(sectionManager.getCellIndices({ x: 0, y: 0, width: 2, height: 2 })).to.deep.equal([0])
-        expect(sectionManager.getCellIndices({ x: 2, y: 0, width: 2, height: 2 })).to.deep.equal([1, 2, 3])
-        expect(sectionManager.getCellIndices({ x: 4, y: 0, width: 2, height: 2 })).to.deep.equal([6])
-        expect(sectionManager.getCellIndices({ x: 0, y: 2, width: 2, height: 2 })).to.deep.equal([4])
-        expect(sectionManager.getCellIndices({ x: 2, y: 2, width: 2, height: 2 })).to.deep.equal([3, 4, 5])
-        expect(sectionManager.getCellIndices({ x: 4, y: 2, width: 2, height: 2 })).to.deep.equal([7, 8, 9])
+        expect(sectionManager.getCellIndices({ x: 0, y: 0, width: 2, height: 2 })).to.deep.equal([
+            0
+        ])
+        expect(sectionManager.getCellIndices({ x: 2, y: 0, width: 2, height: 2 })).to.deep.equal([
+            1,
+            2,
+            3
+        ])
+        expect(sectionManager.getCellIndices({ x: 4, y: 0, width: 2, height: 2 })).to.deep.equal([
+            6
+        ])
+        expect(sectionManager.getCellIndices({ x: 0, y: 2, width: 2, height: 2 })).to.deep.equal([
+            4
+        ])
+        expect(sectionManager.getCellIndices({ x: 2, y: 2, width: 2, height: 2 })).to.deep.equal([
+            3,
+            4,
+            5
+        ])
+        expect(sectionManager.getCellIndices({ x: 4, y: 2, width: 2, height: 2 })).to.deep.equal([
+            7,
+            8,
+            9
+        ])
     })
 })

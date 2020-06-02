@@ -8,6 +8,4 @@ const plugin = {
 }
 
 export default plugin
-export {
-    VirtualCollection
-}
+export { VirtualCollection }
