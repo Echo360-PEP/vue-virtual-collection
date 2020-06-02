@@ -90,7 +90,7 @@ var Component = __webpack_require__(8)(
   /* template */
   __webpack_require__(9),
   /* scopeId */
-  "data-v-59540f42",
+  "data-v-75486378",
   /* cssModules */
   null
 )
@@ -559,7 +559,7 @@ exports = module.exports = __webpack_require__(7)();
 
 
 // module
-exports.push([module.i, ".vue-virtual-collection[data-v-59540f42]{overflow:scroll;-webkit-overflow-scrolling:touch}.vue-virtual-collection-container[data-v-59540f42]{position:relative}.vue-virtual-collection .cell-container[data-v-59540f42]{position:absolute;top:0}", ""]);
+exports.push([module.i, ".vue-virtual-collection[data-v-75486378]{overflow:scroll;-webkit-overflow-scrolling:touch}.vue-virtual-collection-container[data-v-75486378]{position:relative}.vue-virtual-collection .cell-container[data-v-75486378]{position:absolute;top:0}", ""]);
 
 // exports
 
@@ -716,7 +716,7 @@ var content = __webpack_require__(6);
 if(typeof content === 'string') content = [[module.i, content, '']];
 if(content.locals) module.exports = content.locals;
 // add the styles to the DOM
-var update = __webpack_require__(11)("ede3d16a", content, true);
+var update = __webpack_require__(11)("4c3186bc", content, true);
 
 /***/ }),
 /* 11 */
